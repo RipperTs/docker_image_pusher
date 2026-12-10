@@ -1,8 +1,1 @@
-# poco v0.9.2-rc.5
-ghcr.io/ai-fsxgt/poco-backend:latest
-ghcr.io/ai-fsxgt/poco-executor-manager:latest
-ghcr.io/ai-fsxgt/poco-frontend:latest
-ghcr.io/ai-fsxgt/poco-memory-service:latest
-ghcr.io/ai-fsxgt/poco-ai-note-worker:latest
-ghcr.io/ai-fsxgt/poco-im-gateway:latest
-ghcr.io/ai-fsxgt/poco-executor:latest
+registry.cn-hangzhou.aliyuncs.com/ripper/umami:latest
