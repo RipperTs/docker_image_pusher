@@ -1,1 +1,1 @@
-ghcr.io/ai-fsxgt/recorder-server
+ghcr.io/ai-fsxgt/recorder-web
