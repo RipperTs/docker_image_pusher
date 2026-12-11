@@ -1,1 +1,1 @@
-ghcr.io/umami-software/umami:latest
+ghcr.io/ai-fsxgt/recorder-server
