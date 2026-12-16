@@ -1,1 +1,1 @@
-ghcr.io/ai-fsxgt/erp2dingtalk:1.2.1
+ghcr.io/ai-fsxgt/erp2dingtalk:latest
