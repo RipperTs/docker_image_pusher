@@ -1,1 +1,1 @@
-ghcr.io/ai-fsxgt/erp2dingtalk
+ghcr.io/ai-fsxgt/recorder-server
