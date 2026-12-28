@@ -1,4 +1,4 @@
-# poco v0.10.0
+# poco v0.10.1-rc.1
 ghcr.io/ai-fsxgt/poco-backend:latest
 ghcr.io/ai-fsxgt/poco-executor-manager:latest
 ghcr.io/ai-fsxgt/poco-frontend:latest
